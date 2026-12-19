@@ -1,386 +1,146 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mr.Byt — Maishiy xizmatlar va uy taʼmiri Toshkentda</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23f59e0b'><path d='M21.71 20.29l-4.7-4.7A8 8 0 1010 18a7.93 7.93 0 005.59-2.41l4.7 4.7a1 1 0 001.42-1.42zM4 10a6 6 0 116 6 6 6 0 01-6-6zM14.7 9.3l-2.4-2.4a1 1 0 00-1.4 0l-.9.9 3.8 3.8.9-.9a1 1 0 000-1.4z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usta chaqir (Toxa) — Santexnik, elektrik va uy ustasini bir soatda chaqirish</title>
+<meta name="description" content="Narxni ustani chaqirishdan oldin bilasiz. Usta kelib koʻradi, aytgan narxidan ortiq soʻramaydi, ish bitgach 6 oylik kafolat qoldiradi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#c2410c;--dark:#2a1004;--accent:#1d4ed8;--soft:#fdf3ec;--font:'Archivo'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span><span>Usta chaqir <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Usta chaqirish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-box"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
-        <span class="logo-name">Mr.<span>Byt</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#qanday-ishlaydi" class="nav-link">Qanday ishlaydi</a>
-        <a href="#xizmatlar" class="nav-link">Xizmatlar</a>
-        <a href="#narxlar" class="nav-link">Narxlar</a>
-        <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#chaqirish" class="btn btn-primary nav-btn">Usta chaqirish</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Santexnik, elektrik va uy ustasini bir soatda chaqirish</p>
+      <h1>Krandan suv oqyaptimi yoki rozetka ishlamayaptimi — usta bir soatda keladi</h1>
+      <p class="lead">Narxni ustani chaqirishdan oldin bilasiz. Usta kelib koʻradi, aytgan narxidan ortiq soʻramaydi, ish bitgach 6 oylik kafolat qoldiradi.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Usta chaqirish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Toshkent boʻylab 60 daqiqada</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Narx oldindan maʼlum</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Ishga 6 oy kafolat</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c03.jpg" alt="Usta chaqir" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="badge"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Tezkor professional xizmat</div>
-        <h1 class="hero-title">Uyingizdagi har qanday taʼmirni 45 daqiqada hal qilamiz</h1>
-        <p class="hero-desc">
-          Santexnika, elektr, maishiy texnika va mebel taʼmiri boʻyicha tajribali ustalar Toshkent boʻylab bir qoʻngʻiroq bilan eshigingiz oldida. 1 yillik rasmiy kafolat bilan.
-        </p>
-        <div class="hero-actions">
-          <a href="#chaqirish" class="btn btn-primary btn-lg">Tezkor usta chaqirish</a>
-          <a href="#xizmatlar" class="btn btn-outline btn-lg">Barcha xizmatlar</a>
-        </div>
-        <div class="hero-info-pills">
-          <div class="pill-item">
-            <span>⏱️ 45 daqiqada yetib borish</span>
-          </div>
-          <div class="pill-item">
-            <span><i class="fa-solid fa-receipt" aria-hidden="true"></i> Shaffof narxlar</span>
-          </div>
-          <div class="pill-item">
-            <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> 1 yillik kafolat</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="call-card">
-          <div class="call-badge">Navbatchi usta boʻsh</div>
-          <h3>Shoshilinch taʼmir kerakmi?</h3>
-          <p>Kran oqyaptimi, rozetka ishlamay qoldimi yoki maishiy texnika buzildimi?</p>
-          <div class="quick-call-box">
-            <span class="qc-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
-            <div>
-              <small>Tezkor aloqa raqami:</small>
-              <strong>+998 71 200 88 44</strong>
-            </div>
-          </div>
-          <a href="#chaqirish" class="btn btn-primary btn-block">Onlayn buyurtma berish</a>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Santexnika" aria-selected="false">Santexnika</button><button type="button" role="tab" data-g="Elektr" aria-selected="false">Elektr</button><button type="button" role="tab" data-g="Uy ishlari" aria-selected="false">Uy ishlari</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Santexnika">
+        <div><h3>Kran yoki smesitel almashtirish</h3><p>Eskisini yechib, yangisini oʻrnatish</p></div>
+        <div class="price"><b>120 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Santexnika">
+        <div><h3>Unitaz oʻrnatish</h3><p>Bachokni ulash va germetiklash bilan</p></div>
+        <div class="price"><b>250 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Santexnika">
+        <div><h3>Quvur tiqilishini ochish</h3><p>Oshxona yoki vannaxona</p></div>
+        <div class="price"><b>150 000 soʻm</b><span>/ nuqta</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Elektr">
+        <div><h3>Rozetka yoki kalit</h3><p>Almashtirish yoki yangisini oʻrnatish</p></div>
+        <div class="price"><b>60 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Elektr">
+        <div><h3>Lyustra osish</h3><p>Yigʻish va ulash bilan</p></div>
+        <div class="price"><b>150 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Uy ishlari">
+        <div><h3>Mebel yigʻish</h3><p>Shkaf, karavot, oshxona mebeli</p></div>
+        <div class="price"><b>200 000 soʻm</b><span>/ soat</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Uy ishlari">
+        <div><h3>Konditsioner tozalash</h3><p>Ichki va tashqi blok, freon tekshiruvi</p></div>
+        <div class="price"><b>250 000 soʻm</b><span>/ dona</span><button type="button" class="pick" data-id="x6">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- QANDAY ISHLAYDI -->
-  <section class="section bg-light" id="qanday-ishlaydi">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Oson jarayon</span>
-        <h2 class="section-title">Usta chaqirish qanday amalga oshadi?</h2>
-        <p class="section-desc">Ortiqcha vaqt yoʻqotmaysiz, butun jarayon bir necha bosqichdan iborat.</p>
-      </div>
-
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-badge">1</div>
-          <h3>Ariza qoldirasiz</h3>
-          <p>Saytda forma orqali yoki telefon orqali muammo haqida qisqacha xabar berasiz.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-badge">2</div>
-          <h3>Usta yetib keladi</h3>
-          <p>Eng yaqin hududdagi ixtisoslashgan usta 45 daqiqa ichida barcha asboblari bilan tashrif buyuradi.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-badge">3</div>
-          <h3>Tekshirib qabul qilasiz</h3>
-          <p>Ish yakunlangach sinab koʻrasiz, kafolat chekini olasiz va toʻlovni amalga oshirasiz.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c09.jpg" alt="Usta chaqir" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Har bir usta tekshirilgan va hujjatlari bor</h2>
+      <p>Bizda 35 nafar usta ishlaydi. Ishga olishdan oldin ularni sinov ishida koʻramiz va hujjatlarini tekshiramiz. Har bir buyurtmadan keyin mijoz ustani baholaydi — past baho olgan usta qayta oʻqishga yuboriladi.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Usta oʻz asboblari bilan keladi</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Material kerak boʻlsa, chek bilan olib keladi</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Ishdan keyin joyni tozalab ketadi</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- XIZMATLAR -->
-  <section class="section" id="xizmatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Bizning yoʻnalishlar</span>
-        <h2 class="section-title">Uyingiz uchun barcha turdagi maishiy xizmatlar</h2>
-        <p class="section-desc">Mayda nosozliklardan tortib toʻliq xonadon taʼmirigacha professional yordam.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Muammoni yozing</h3><p>Yoki surat yuboring</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Narx va vaqt</h3><p>Operator darhol aytadi</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Usta keladi</h3><p>Bir soat ichida</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Toʻlov</h3><p>Ish bitgandan keyin</p></li></ol>
+  </div>
+</section>
 
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="s-icon"><i class="fa-solid fa-shower" aria-hidden="true"></i></div>
-          <h3>Santexnika ishlari</h3>
-          <p>Kran, unitaz, dush kabinasi oʻrnatish, quvurlar almashtirish va tiqilib qolgan quvurlarni tozalash.</p>
-          <div class="s-price">120 000 soʻmdan</div>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Kechasi ham kelasizlarmi?</summary><p>Suv toshqini va elektr uzilishi uchun 24 soat. Tungi chaqiruv qoʻshimcha 50 000 soʻm.</p></details>
+    <details><summary>Material narxi kiradimi?</summary><p>Yoʻq, xizmat narxi faqat ish uchun. Materialni oʻzingiz olasiz yoki usta chek bilan olib keladi.</p></details>
+    <details><summary>Ish yoqmasa nima boʻladi?</summary><p>Kafolat davrida usta bepul qaytib keladi va kamchilikni tuzatadi.</p></details>
+  </div>
+</section>
 
-        <div class="service-card">
-          <div class="s-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
-          <h3>Elektr montaj</h3>
-          <p>Lyustra va lampalar ilish, rozetkalar oʻrnatish, qisqa tutashuvni aniqlash va simlarni almashtirish.</p>
-          <div class="s-price">90 000 soʻmdan</div>
-        </div>
-
-        <div class="service-card">
-          <div class="s-icon"><i class="fa-solid fa-snowflake" aria-hidden="true"></i></div>
-          <h3>Konditsioner servisi</h3>
-          <p>Tozalash, antibakterial ishlov berish, freon quyish va yangi konditsionerlarni sifatli oʻrnatish.</p>
-          <div class="s-price">180 000 soʻmdan</div>
-        </div>
-
-        <div class="service-card">
-          <div class="s-icon"><i class="fa-solid fa-couch" aria-hidden="true"></i></div>
-          <h3>Mebel yigʻish va taʼmir</h3>
-          <p>Shkaf, karavot, oshxona garniturini yigʻish, eshik petlyalarini va tortmalarni sozlash.</p>
-          <div class="s-price">140 000 soʻmdan</div>
-        </div>
-
-        <div class="service-card">
-          <div class="s-icon"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></div>
-          <h3>Maishiy texnika taʼmiri</h3>
-          <p>Kir yuvish mashinasi, muzlatgich, changyutgich va mikrotoʻlqinli pechlar nosozligini bartaraf etish.</p>
-          <div class="s-price">150 000 soʻmdan</div>
-        </div>
-
-        <div class="service-card">
-          <div class="s-icon"><i class="fa-solid fa-hammer" aria-hidden="true"></i></div>
-          <h3>Erkak kishi bir soatga</h3>
-          <p>Karniz ilish, rasm osish, qulf almashtirish va mayda uy yumushlarini tezda bitkazish.</p>
-          <div class="s-price">80 000 soʻmdan</div>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Ustani chaqirish</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998781500808">+998 78 150 08 08</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Chilonzor tumani, Muqimiy koʻchasi, 166-uy<small>Moʻljal: «Mirzo Ulugʻbek» metrosi</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Har kuni 8:00 – 22:00, avariya 24 soat</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>usta@ustachaqir-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @ustachaqir_uz</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- NARXLAR -->
-  <section class="section bg-light" id="narxlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Shaffof narxlar</span>
-        <h2 class="section-title">Ommabop xizmatlar smetasi</h2>
-        <p class="section-desc">Ish boshlanishidan oldin aniq narx aytiladi, yakunda kutilmagan ustamalar boʻlmaydi.</p>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Kran yoki smesitel almashtirish — 120 000 soʻm</option><option value="x1">Unitaz oʻrnatish — 250 000 soʻm</option><option value="x2">Quvur tiqilishini ochish — 150 000 soʻm</option><option value="x3">Rozetka yoki kalit — 60 000 soʻm</option><option value="x4">Lyustra osish — 150 000 soʻm</option><option value="x5">Mebel yigʻish — 200 000 soʻm</option><option value="x6">Konditsioner tozalash — 250 000 soʻm</option></select></label>
+      <div class="row2">
+        <label>Soni<input id="f-extra" name="extra" type="number" min="1" value="1"></label>
+        <label>Qulay vaqt<input id="f-date" name="date" type="datetime-local"></label>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Usta chaqirish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="price-table-box">
-        <div class="table-row table-head">
-          <span>Xizmat turi</span>
-          <span>Bajarilish vaqti</span>
-          <span>Namunaviy narx</span>
-        </div>
-        <div class="table-row">
-          <span>Aralashtirgich (smesitel) almashtirish</span>
-          <span>30 - 45 daqiqa</span>
-          <strong>120 000 soʻm</strong>
-        </div>
-        <div class="table-row">
-          <span>Katta lyustra va qandil oʻrnatish</span>
-          <span>40 - 60 daqiqa</span>
-          <strong>150 000 soʻm</strong>
-        </div>
-        <div class="table-row">
-          <span>Kir yuvish mashinasini ulash va sinash</span>
-          <span>30 daqiqa</span>
-          <strong>130 000 soʻm</strong>
-        </div>
-        <div class="table-row">
-          <span>Konditsionerni toʻliq yuvish va tozalash</span>
-          <span>50 - 70 daqiqa</span>
-          <strong>220 000 soʻm</strong>
-        </div>
-        <div class="table-row">
-          <span>Eshik qulfi yoki tutqichini yangilash</span>
-          <span>30 daqiqa</span>
-          <strong>95 000 soʻm</strong>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- AFZALLIKLAR -->
-  <section class="section" id="afzalliklar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Nega Mr.Byt?</span>
-        <h2 class="section-title">Minglab xonadonlar ishonch bildirgan servis</h2>
-        <p class="section-desc">Biz har bir mijozning uyi va mulkiga oʻz uyimizdek ehtiyotkorlik bilan munosabatda boʻlamiz.</p>
-      </div>
-
-      <div class="advantages-grid">
-        <div class="adv-card">
-          <div class="adv-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
-          <h3>1 yillik yozma kafolat</h3>
-          <p>Har bir bajarilgan ishga rasmiy kafolat qogʻozi beriladi. Agar nosozlik qaytarilsa, bepul tuzatib beramiz.</p>
-        </div>
-        <div class="adv-card">
-          <div class="adv-icon"><i class="fa-solid fa-toolbox" aria-hidden="true"></i></div>
-          <h3>Professional asboblar</h3>
-          <p>Ustalarimiz oʻzlari bilan eng zamonaviy elektroinstrumentlar va ehtiyot qismlarni olib kelishadi.</p>
-        </div>
-        <div class="adv-card">
-          <div class="adv-icon"><i class="fa-solid fa-soap" aria-hidden="true"></i></div>
-          <h3>Ishdan soʻng tozalik</h3>
-          <p>Usta ish yakunlangach, barcha qoldiq va changlarni tozalab, xonani saranjom holatda topshiradi.</p>
-        </div>
-        <div class="adv-card">
-          <div class="adv-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
-          <h3>Tekshirilgan ustalar</h3>
-          <p>Jamoamizdagi har bir mutaxassis sinovdan va shaxsiy suhbatdan oʻtgan, odobli va tartibli insonlar.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mijozlar fikri</span>
-        <h2 class="section-title">Biz haqimizda xonadon egalari nima deydi?</h2>
-        <p class="section-desc">Haqiqiy tajribalar va iliq minnatdorchiliklar.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="review-item">
-          <div class="rev-stars">★★★★★</div>
-          <p class="rev-content">"Kechasi oshxonadagi quvur yorilib suv toshdi. Mr.Byt ustasi 35 daqiqada yetib kelib, yangi qism qoʻyib berdi. Rahmat tezkorlik uchun!"</p>
-          <div class="rev-author">
-            <strong>Gulnora Karimova</strong>
-            <span>Uy bekasi, Yunusobod tumani</span>
-          </div>
-        </div>
-
-        <div class="review-item">
-          <div class="rev-stars">★★★★★</div>
-          <p class="rev-content">"Yangi kvartiraga koʻchib oʻtganimizda hamma mebellarni va lyustralarni bitta kunda yigʻib berishdi. Juda sifatli, toza va xushmuomala ustalar."</p>
-          <div class="rev-author">
-            <strong>Sherzod Rustamov</strong>
-            <span>Muhandis, Sergeli tumani</span>
-          </div>
-        </div>
-
-        <div class="review-item">
-          <div class="rev-stars">★★★★★</div>
-          <p class="rev-content">"Konditsionerim sovitmay qoʻygan edi. Freon quyib, filtrlarni yuvishdi, hozir yangiday muzlatib ishlayapti. Narxlari ham hamyonbop ekan."</p>
-          <div class="rev-author">
-            <strong>Farhod Aliyev</strong>
-            <span>Tadbirkor, Chilonzor tumani</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BOGʻLANISH VA FORMA -->
-  <section class="section" id="chaqirish">
-    <div class="container">
-      <div class="order-box">
-        <div class="order-text">
-          <span class="sub-title text-gold">Tezkor chaqiruv</span>
-          <h2 class="order-title">Ustani hoziroq uyingizga chaqiring</h2>
-          <p class="order-desc">
-            Manzilingiz va muammoni yozing. Eng yaqin usta zudlik bilan yoʻlga chiqadi.
-          </p>
-          <div class="order-direct">
-            <p>Toʻgʻridan-toʻgʻri dispetcher raqami:</p>
-            <strong class="phone-big">+998 71 200 88 44</strong>
-          </div>
-        </div>
-
-        <div class="order-form-container">
-          <form class="order-form" action="#chaqirish" method="get">
-            <div class="form-group">
-              <label for="c-name">Ismingiz</label>
-              <input type="text" id="c-name" placeholder="Masalan: Ulugʻbek" required>
-            </div>
-            <div class="form-group">
-              <label for="c-phone">Telefon raqamingiz</label>
-              <input type="tel" id="c-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="c-service">Xizmat turi</label>
-              <select id="c-service">
-                <option value="plumb">Santexnika taʼmiri</option>
-                <option value="electro">Elektr montaj</option>
-                <option value="climat">Konditsioner xizmati</option>
-                <option value="mebel">Mebel yigʻish</option>
-                <option value="appliance">Maishiy texnika taʼmiri</option>
-                <option value="other">Boshqa xizmat</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="c-address">Tuman va manzil</label>
-              <input type="text" id="c-address" placeholder="Masalan: Mirzo Ulugʻbek tumani, 5-mavze" required>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block btn-lg">Usta buyurtma qilish</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-box"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
-            <span class="logo-name text-white">Mr.<span>Byt</span></span>
-          </div>
-          <p class="brand-info">
-            Toshkent boʻylab barcha turdagi maishiy taʼmir va oʻrnatish xizmatlari. 24 soat aloqadamiz.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Xizmatlar</h4>
-          <ul>
-            <li><a href="#xizmatlar">Santexnika ishlari</a></li>
-            <li><a href="#xizmatlar">Elektr montaj</a></li>
-            <li><a href="#xizmatlar">Konditsioner servisi</a></li>
-            <li><a href="#xizmatlar">Mebel yigʻish</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Maʼlumot</h4>
-          <ul>
-            <li><a href="#qanday-ishlaydi">Qanday ishlaydi</a></li>
-            <li><a href="#narxlar">Xizmatlar narxi</a></li>
-            <li><a href="#afzalliklar">Kafolat shartlari</a></li>
-            <li><a href="#fikrlar">Mijozlar fikri</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Aloqa</h4>
-          <p>Toshkent shahri, Shayxontohur tumani</p>
-          <p>+998 71 200 88 44</p>
-          <p>Har kuni: 08:00 — 22:00</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Mr.Byt maishiy xizmatlar. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span><span>Usta chaqir <small>(Toxa)</small></span></a><p>Santexnik, elektrik va uy ustasini bir soatda chaqirish.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 78 150 08 08</span><span>Har kuni 8:00 – 22:00, avariya 24 soat</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Matchfit_Plumbing_Competition.jpg">matchfitskills from Provista Plumbing &amp;amp; Gas in Perth, WA</a>, CC BY-SA 2.0; <a href="https://commons.wikimedia.org/wiki/File:Electrician_Mike_Hughes_Installing_Meter_Base.jpg">Team Massachusetts 4D Home</a>, CC BY 2.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Kran yoki smesitel almashtirish","price":120000},{"id":"x1","name":"Unitaz oʻrnatish","price":250000},{"id":"x2","name":"Quvur tiqilishini ochish","price":150000},{"id":"x3","name":"Rozetka yoki kalit","price":60000},{"id":"x4","name":"Lyustra osish","price":150000},{"id":"x5","name":"Mebel yigʻish","price":200000},{"id":"x6","name":"Konditsioner tozalash","price":250000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
